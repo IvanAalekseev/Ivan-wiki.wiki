@@ -1,4 +1,5 @@
-```phpfunction pre ($var,  $all = false, $hide = false, $die = false)
+```php
+function pre ($var,  $all = false, $hide = false, $die = false)
 {
 	global $USER;
 	if ($USER->IsAdmin() || $all) {
