@@ -1,1 +1,1 @@
-## [is_mobile](https://github.com/IvanAalekseev/Ivan-wiki/wiki/is_mobile)
+[is_mobile](https://github.com/IvanAalekseev/Ivan-wiki/wiki/is_mobile)
