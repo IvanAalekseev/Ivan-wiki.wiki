@@ -1,1 +1,1 @@
-## Полезные php скрипты
+## [is_mobile](https://github.com/IvanAalekseev/Ivan-wiki/wiki/is_mobile)
