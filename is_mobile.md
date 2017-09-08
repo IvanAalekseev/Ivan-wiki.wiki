@@ -1,4 +1,4 @@
-function is_mobile(){
+`function is_mobile(){
 	if(
 		strpos($_SERVER['REQUEST_URI'], '/m/') !== 0  
 		&&  (
@@ -10,4 +10,4 @@ function is_mobile(){
 		return true;
 	}
 	return false;
-}
+}`
